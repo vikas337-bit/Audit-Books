@@ -1,0 +1,6 @@
+{
+  "name": "JPNR Corporate Consultant Pvt Ltd",
+  "description": "In-house practice management and timesheet portal for JPNR Corporate Consultant Pvt Ltd with role-based panels, today's tracker, compliance, invoicing, and client data export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
